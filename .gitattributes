@@ -1,0 +1,13 @@
+# 统一换行符，避免 Windows / macOS 互相改文件
+* text=auto eol=lf
+
+# 这两个必须保持 CRLF（PowerShell / cmd 在 Windows 上最稳）
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# 二进制
+*.png binary
+*.jpg binary
+*.stl binary
+*.zip binary
