@@ -1,0 +1,6 @@
+{
+  "name": "电子鱼缸",
+  "chip": "ESP32S3",
+  "expect": ["CPU"],
+  "note": "ESP32-S3 SuperMini + ST7789 240x240，160 MHz"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "撒食卡片",
+  "chip": "ESP32C3",
+  "expect": ["CPU", "采样"],
+  "note": "ESP32-C3 SuperMini + 2.13/2.7 寸墨水屏 + LIS3DSH，80 MHz"
+}
